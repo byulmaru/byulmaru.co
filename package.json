@@ -40,14 +40,14 @@
     "jsdom": "^29.1.1",
     "playwright-core": "1.61.1",
     "prettier": "^3.8.1",
-    "prettier-plugin-brace-style": "^0.10.1",
+    "prettier-plugin-brace-style": "^0.10.4",
     "prettier-plugin-tailwindcss": "^0.7.2",
     "tailwindcss": "^4.2.2",
     "typescript": "^6.0.2",
     "typescript-eslint": "^8.58.1",
-    "vite": "^8.0.7",
+    "vite": "^8.1.7",
     "vitest": "^4.1.10",
-    "wrangler": "^4.81.0"
+    "wrangler": "^4.176.0"
   },
   "dependencies": {
     "@react-three/fiber": "^9.7.0",
